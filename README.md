@@ -54,8 +54,12 @@ machine-executable launcher returned in `next_steps`, then check the installatio
 ```bash
 dcc-mcp-katana doctor --json
 dcc-mcp-katana verify --json
-dcc-mcp-cli load-skill katana-nodegraph --dcc-type katana
+dccmcp load-skill katana-nodegraph --dcc-type katana
 ```
+
+The gateway example uses a current [DCC MCP CLI](https://github.com/dcc-mcp/dcc-mcp-cli)
+with the `dccmcp` command; older CLI installations may provide only the
+`dcc-mcp-cli` compatibility command.
 
 Each instance uses an OS-assigned port and registers with DCC-MCP discovery.
 Agents should use the stable local gateway at `http://127.0.0.1:9765/mcp`;
@@ -141,6 +145,6 @@ python -m build
 python -m twine check dist/*
 ```
 
-Agent workflows should use `dcc-mcp-cli search`, `describe`, and `call` rather
+Agent workflows should use `dccmcp search`, `describe`, and `call` rather
 than bypassing typed tools. If a tool is not visible, load the progressive
 `katana-nodegraph` skill first.

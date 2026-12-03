@@ -6,7 +6,7 @@ Canonical raw runbook: <https://raw.githubusercontent.com/dcc-mcp/dcc-mcp-katana
 
 - Foundry Katana 6.0 or newer.
 - Python 3.9 or newer in the environment that loads the adapter.
-- `dcc-mcp-core` 0.19.45 or newer.
+- `dcc-mcp-core` >=0.19.45 and <0.21.0, as required by the current package metadata.
 - `dcc-mcp-katana` installed in that same Python environment.
 
 The installer is supported on Windows, Linux, and macOS. The selected Katana build must also
@@ -15,7 +15,8 @@ be supported on that platform by Foundry. No UI automation is required.
 ## Supported versions
 
 The preflight reads the real Katana and target-Python versions before changing files. Katana
-6.0 or newer is accepted. Python 3.9 through 3.12 are covered by the repository CI.
+6.0 or newer is accepted. The repository CI tests Python 3.9 and 3.12; it does not
+test every intermediate version.
 Use `--dcc-path <katanaBin>` and `--python <python>` when automatic discovery is ambiguous.
 
 ## Agent quick path
@@ -58,8 +59,12 @@ Start Katana using the launcher from the install result, then run:
 ```bash
 dcc-mcp-katana doctor --json
 dcc-mcp-katana verify --json
-dcc-mcp-cli wait-ready --dcc-type katana
+dccmcp wait-ready --dcc-type katana
 ```
+
+The gateway command requires a current [DCC MCP CLI](https://github.com/dcc-mcp/dcc-mcp-cli)
+that provides `dccmcp`. Older installations may provide only the compatible
+`dcc-mcp-cli` command; this CLI is separate from the Katana adapter package.
 
 `verify` checks the receipt and launcher digest, imports the adapter in the recorded target
 interpreter, waits for shared Core dispatch readiness, and calls the typed Katana `get_status`
