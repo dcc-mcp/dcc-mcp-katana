@@ -6,7 +6,7 @@ Canonical raw runbook: <https://raw.githubusercontent.com/dcc-mcp/dcc-mcp-katana
 
 - Foundry Katana 6.0 or newer.
 - Python 3.9 or newer in the environment that loads the adapter.
-- `dcc-mcp-core` >=0.19.45 and <0.21.0, as required by the current package metadata.
+- `dcc-mcp-core` >=0.22.2 and <0.23.0, as required by the current package metadata.
 - `dcc-mcp-katana` installed in that same Python environment.
 
 The installer is supported on Windows, Linux, and macOS. The selected Katana build must also
