@@ -36,10 +36,29 @@ This block is generated from the catalog entry in
 Re-run the generator after changing the catalog.
 <!-- dcc-mcp-coverage-pointer:end -->
 
-## Install in Katana's Python environment
+## Install and enable
+
+The DCC-MCP CLI is the standard installation and activation path. Install a
+current [DCC-MCP CLI](https://github.com/dcc-mcp/dcc-mcp-cli), which provides
+`dccmcp` (older installations may provide the `dcc-mcp-cli` compatibility
+command), then install the adapter and its bundled skill from the catalog:
+
+```bash
+dccmcp marketplace search --query dcc-mcp-katana
+dccmcp marketplace install dcc-mcp-katana --reload
+dccmcp load-skill katana-nodegraph --dcc-type katana
+```
+
+The command names above use the primary `dccmcp` executable; substitute
+`dcc-mcp-cli` with the same arguments when that is the only available name.
+Reload the running adapter or restart Katana after installation, then check
+that discovery exposes the typed Katana tools.
 
 See the canonical [Install and upgrade](install.md) runbook for supported versions, explicit
 host/Python overrides, status, verification, rollback, upgrade, and receipt-driven uninstall.
+
+For environments that do not use the shared CLI, the wheel remains a
+host-side supplement for the Python environment that loads the adapter:
 
 ```bash
 python -m pip install dcc-mcp-katana
@@ -54,12 +73,7 @@ machine-executable launcher returned in `next_steps`, then check the installatio
 ```bash
 dcc-mcp-katana doctor --json
 dcc-mcp-katana verify --json
-dccmcp load-skill katana-nodegraph --dcc-type katana
 ```
-
-The gateway example uses a current [DCC MCP CLI](https://github.com/dcc-mcp/dcc-mcp-cli)
-with the `dccmcp` command; older CLI installations may provide only the
-`dcc-mcp-cli` compatibility command.
 
 Each instance uses an OS-assigned port and registers with DCC-MCP discovery.
 Agents should use the stable local gateway at `http://127.0.0.1:9765/mcp`;
