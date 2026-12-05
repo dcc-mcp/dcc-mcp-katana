@@ -2,6 +2,21 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.5.3](https://github.com/dcc-mcp/dcc-mcp-katana/compare/v0.5.2...v0.5.3) (2026-12-05)
+
+
+### Bug Fixes
+
+* require dcc-mcp-core 0.22.2 for the shared registry ([#26](https://github.com/dcc-mcp/dcc-mcp-katana/issues/26)) ([e2a446d](https://github.com/dcc-mcp/dcc-mcp-katana/commit/e2a446dc623409a6aa5845eac245f896b7f3d5f0))
+
+
+### Documentation
+
+* clarify Katana installation requirements ([b65c727](https://github.com/dcc-mcp/dcc-mcp-katana/commit/b65c7277d72a9045a0cb3f0041d542d6be95cb71))
+* refresh the generated DCC-MCP host matrix pointer ([bcde230](https://github.com/dcc-mcp/dcc-mcp-katana/commit/bcde2301a49a685181f8715746ca13274167ca55))
+* refresh the generated DCC-MCP host matrix pointer ([ac506e0](https://github.com/dcc-mcp/dcc-mcp-katana/commit/ac506e0f1346dbba5f1175ea09a72582e853cb8f))
+* refresh the generated DCC-MCP host matrix pointer ([#22](https://github.com/dcc-mcp/dcc-mcp-katana/issues/22)) ([68cfe5c](https://github.com/dcc-mcp/dcc-mcp-katana/commit/68cfe5ce3b33c1fc41ce0a6b94e312c17bb64140))
+
 ## [0.5.2](https://github.com/dcc-mcp/dcc-mcp-katana/compare/v0.5.1...v0.5.2) (2026-10-17)
 
 
