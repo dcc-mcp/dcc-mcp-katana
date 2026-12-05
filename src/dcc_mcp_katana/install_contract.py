@@ -35,7 +35,7 @@ except AttributeError:  # Compatibility until the Core #2252 exports reach the m
     EXIT_OK, EXIT_PREFLIGHT, EXIT_ACQUIRE = 0, 10, 20
     EXIT_INSTALL, EXIT_VERIFY, EXIT_REQUIRES_RESTART = 30, 40, 50
 
-MIN_CORE_VERSION = "0.19.45"
+MIN_CORE_VERSION = "0.22.2"
 MIN_KATANA_MAJOR = 6
 LIFECYCLE_VERBS = {"install", "status", "verify", "uninstall", "upgrade"}
 

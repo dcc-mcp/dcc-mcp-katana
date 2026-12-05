@@ -32,7 +32,7 @@ def test_install_dry_run_preserves_existing_katana_resources(tmp_path, monkeypat
             else json.dumps(
                 {
                     "python_version": "3.12.10",
-                    "dcc-mcp-core": "0.20.8",
+                    "dcc-mcp-core": "0.22.2",
                     "dcc-mcp-katana": __version__,
                 }
             )
@@ -82,7 +82,7 @@ def test_preflight_rejects_target_adapter_version_mismatch(tmp_path, monkeypatch
             else json.dumps(
                 {
                     "python_version": "3.12.10",
-                    "dcc-mcp-core": "0.20.8",
+                    "dcc-mcp-core": "0.22.2",
                     "dcc-mcp-katana": _STALE_ADAPTER_VERSION,
                 }
             )
@@ -124,7 +124,7 @@ def test_install_writes_owned_launcher_and_receipt_idempotently(tmp_path, monkey
             else json.dumps(
                 {
                     "python_version": "3.12.10",
-                    "dcc-mcp-core": "0.20.8",
+                    "dcc-mcp-core": "0.22.2",
                     "dcc-mcp-katana": __version__,
                 }
             )
@@ -191,7 +191,7 @@ def test_status_uses_receipt_without_launching_katana(tmp_path, monkeypatch, cap
             else json.dumps(
                 {
                     "python_version": "3.12.10",
-                    "dcc-mcp-core": "0.20.8",
+                    "dcc-mcp-core": "0.22.2",
                     "dcc-mcp-katana": __version__,
                 }
             )
@@ -241,7 +241,7 @@ def test_uninstall_consumes_receipt_without_host_preflight(tmp_path, monkeypatch
             else json.dumps(
                 {
                     "python_version": "3.12.10",
-                    "dcc-mcp-core": "0.20.8",
+                    "dcc-mcp-core": "0.22.2",
                     "dcc-mcp-katana": __version__,
                 }
             )
@@ -298,7 +298,7 @@ def test_upgrade_refreshes_stale_version_stamp(tmp_path, monkeypatch, capsys):
             else json.dumps(
                 {
                     "python_version": "3.12.10",
-                    "dcc-mcp-core": "0.20.8",
+                    "dcc-mcp-core": "0.22.2",
                     "dcc-mcp-katana": __version__,
                 }
             )
@@ -348,7 +348,7 @@ def test_verify_reaches_target_import_and_typed_readiness(tmp_path, monkeypatch,
             payload = json.dumps(
                 {
                     "python_version": "3.12.10",
-                    "dcc-mcp-core": "0.20.8",
+                    "dcc-mcp-core": "0.22.2",
                     "dcc-mcp-katana": __version__,
                 }
             )
@@ -423,7 +423,7 @@ def test_lifecycle_json_uses_core_install_sop_v1_required_surface(tmp_path, monk
             else json.dumps(
                 {
                     "python_version": "3.12.10",
-                    "dcc-mcp-core": "0.20.8",
+                    "dcc-mcp-core": "0.22.2",
                     "dcc-mcp-katana": __version__,
                 }
             )
@@ -493,7 +493,7 @@ def test_locked_launcher_returns_requires_restart_contract(tmp_path, monkeypatch
             else json.dumps(
                 {
                     "python_version": "3.12.10",
-                    "dcc-mcp-core": "0.20.8",
+                    "dcc-mcp-core": "0.22.2",
                     "dcc-mcp-katana": __version__,
                 }
             )
@@ -548,7 +548,7 @@ def test_failed_upgrade_restores_previous_launcher_and_receipt(tmp_path, monkeyp
             else json.dumps(
                 {
                     "python_version": "3.12.10",
-                    "dcc-mcp-core": "0.20.8",
+                    "dcc-mcp-core": "0.22.2",
                     "dcc-mcp-katana": __version__,
                 }
             )
@@ -647,7 +647,7 @@ def test_core_dependency_stays_pinned_below_the_next_minor():
     core = re.search(r'"dcc-mcp-core>=[0-9.]+,<(?P<upper>[0-9.]+)"', pyproject)
 
     assert core is not None
-    assert core.group("upper") == "0.21.0"
+    assert core.group("upper") == "0.23.0"
 
 
 def test_ci_core_latest_job_resolves_a_real_core_version():
