@@ -5,7 +5,7 @@ description: >-
   node, parameter, port, timeline, and project-save operations. Not for raw
   Python, expressions, shell commands, or render scripts.
 license: MIT
-compatibility: "Katana NodegraphAPI; dcc-mcp-core 0.19+"
+compatibility: "Katana NodegraphAPI; dcc-mcp-core >=0.22.2,<0.23.0"
 allowed-tools: Python
 metadata:
   dcc-mcp:
