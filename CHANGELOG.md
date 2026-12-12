@@ -2,6 +2,19 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.6.0](https://github.com/dcc-mcp/dcc-mcp-katana/compare/v0.5.3...v0.6.0) (2026-12-12)
+
+
+### Features
+
+* refresh DCC Buddy branding for Katana ([f94c19d](https://github.com/dcc-mcp/dcc-mcp-katana/commit/f94c19d2b13761a9023e76eb755e55ccdd6b9d45))
+* refresh DCC Buddy branding for Katana ([89e7ba1](https://github.com/dcc-mcp/dcc-mcp-katana/commit/89e7ba1d9f27f0863d9b1eaaaeace907330b9b46))
+
+
+### Documentation
+
+* describe node graph inspection and editing ([b5b8f5b](https://github.com/dcc-mcp/dcc-mcp-katana/commit/b5b8f5b210c72c21c1b6f61f6c186abd4e73a4bd))
+
 ## [0.5.3](https://github.com/dcc-mcp/dcc-mcp-katana/compare/v0.5.2...v0.5.3) (2026-12-05)
 
 
