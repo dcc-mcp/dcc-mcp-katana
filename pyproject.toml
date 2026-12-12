@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "dcc-mcp-katana"
 version = "0.5.3"
-description = "DCC Buddy for Katana — Inspect scene graphs and lighting setups through MCP"
+description = "DCC Buddy for Katana — Inspect and edit nodes, ports and parameters in the node graph through MCP"
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
