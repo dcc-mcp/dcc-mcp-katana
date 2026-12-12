@@ -1,0 +1,31 @@
+{
+  "product": "DCC Buddy",
+  "host": "katana",
+  "source": "dcc-mcp/artwork",
+  "revision": "93d5f7b55ddb6877c1e3857d3e64252e6b17d667",
+  "version": "0.2.0-rc.1",
+  "manifest": "studio/adapters/manifest.json",
+  "manifestSha256": "29e3a18cd433cdf2c53e8a2fc39cbd134d61b2cbda1989c59490e35a804f4e74",
+  "assets": [
+    {
+      "path": "docs/assets/dcc-mcp-katana.svg",
+      "source": "studio/adapters/katana/lockup-light.svg",
+      "sha256": "6e398c497c12094569465c72a55bc57ef71aae5ae746a8ff2a1264be178c8a91"
+    },
+    {
+      "path": "docs/assets/dcc-mcp-katana-dark.svg",
+      "source": "studio/adapters/katana/lockup-dark.svg",
+      "sha256": "a839f135f3ef19b722f1871244664c71454ad1befcb7e0583c857ede0831e8cc"
+    },
+    {
+      "path": "docs/assets/dcc-buddy-katana-icon.svg",
+      "source": "studio/adapters/katana/icon-light.svg",
+      "sha256": "5477c298da0c37ca508e7ff50f91e41f356cbb28cb39afc06487c134259fba79"
+    },
+    {
+      "path": "docs/assets/dcc-buddy-katana-icon-dark.svg",
+      "source": "studio/adapters/katana/icon-dark.svg",
+      "sha256": "0346a3aeddf510b5d6879a7b20f382aad97a53c2f510be8c07c3f3346abf0c1c"
+    }
+  ]
+}

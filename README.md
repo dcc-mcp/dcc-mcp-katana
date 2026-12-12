@@ -1,14 +1,13 @@
-# dcc-mcp-katana
+# DCC Buddy for Katana
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dcc-mcp-katana-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="docs/assets/dcc-mcp-katana.svg">
-    <img src="docs/assets/dcc-mcp-katana.svg" alt="DCC-MCP · KATANA" width="600">
+    <img src="docs/assets/dcc-mcp-katana.svg" alt="DCC Buddy for Katana" width="600">
   </picture>
 </p>
 
-Typed DCC-MCP control for Foundry Katana's node graph. Host work is marshalled
+Typed DCC Buddy control for Foundry Katana's node graph. Host work is marshalled
 through Katana's native event queue and runs on the event-processing thread.
 The adapter deliberately does not expose arbitrary Python, parameter
 expressions, render scripts, or shell commands.
@@ -19,13 +18,13 @@ _Illustrative workflow generated with OpenAI ImageGen from the retained source i
 
 <!-- dcc-mcp-coverage-pointer:start -->
 <!-- Generated from dcc-mcp-catalog.yml by scripts/generate_adapter_pointer.py in dcc-mcp/dcc-mcp-core. Do not edit by hand. -->
-## Part of the DCC-MCP host matrix
+## Part of the DCC Buddy host matrix
 
-**dcc-mcp-katana** — Foundry Katana adapter for DCC-MCP.
+**dcc-mcp-katana** — Foundry Katana adapter for DCC Buddy.
 
-It is one of **49 host adapters** in the DCC-MCP catalog. Every adapter speaks the same
-MCP protocol and builds on the same core runtime contract; each one exposes the tools
-its own host needs on top of that.
+It is one of **49 host adapters** in the DCC Buddy catalog. Every adapter speaks the
+same MCP protocol and builds on the same core runtime contract; each one exposes the
+tools its own host needs on top of that.
 
 - [All host adapters and install metadata](https://dcc-mcp.github.io/ecosystem)
 - [Host matrix on the core README](https://github.com/dcc-mcp/dcc-mcp-core#readme)
@@ -57,11 +56,11 @@ dcc-mcp-katana verify --json
 dccmcp load-skill katana-nodegraph --dcc-type katana
 ```
 
-The gateway example uses a current [DCC MCP CLI](https://github.com/dcc-mcp/dcc-mcp-cli)
+The gateway example uses a current [DCC Buddy CLI](https://github.com/dcc-mcp/dcc-mcp-cli)
 with the `dccmcp` command; older CLI installations may provide only the
 `dcc-mcp-cli` compatibility command.
 
-Each instance uses an OS-assigned port and registers with DCC-MCP discovery.
+Each instance uses an OS-assigned port and registers with DCC Buddy discovery.
 Agents should use the stable local gateway at `http://127.0.0.1:9765/mcp`;
 `DCC_MCP_KATANA_PORT` is only for a deliberately fixed direct endpoint.
 

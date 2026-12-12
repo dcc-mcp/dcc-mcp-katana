@@ -1,4 +1,9 @@
-# Install DCC-MCP for Katana
+# Install DCC Buddy for Katana
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dcc-buddy-katana-icon-dark.svg">
+  <img align="right" src="docs/assets/dcc-buddy-katana-icon.svg" width="32" height="32" alt="">
+</picture>
 
 Canonical raw runbook: <https://raw.githubusercontent.com/dcc-mcp/dcc-mcp-katana/main/install.md>
 
@@ -62,7 +67,7 @@ dcc-mcp-katana verify --json
 dccmcp wait-ready --dcc-type katana
 ```
 
-The gateway command requires a current [DCC MCP CLI](https://github.com/dcc-mcp/dcc-mcp-cli)
+The gateway command requires a current [DCC Buddy CLI](https://github.com/dcc-mcp/dcc-mcp-cli)
 that provides `dccmcp`. Older installations may provide only the compatible
 `dcc-mcp-cli` command; this CLI is separate from the Katana adapter package.
 
