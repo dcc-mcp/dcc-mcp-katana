@@ -644,10 +644,15 @@ def test_core_dependency_stays_pinned_below_the_next_minor():
     import re
 
     pyproject = (Path(__file__).resolve().parents[1] / "pyproject.toml").read_text(encoding="utf-8")
-    core = re.search(r'"dcc-mcp-core>=[0-9.]+,<(?P<upper>[0-9.]+)"', pyproject)
+    from dcc_mcp_katana.install_contract import MIN_CORE_VERSION
+
+    core = re.search(r'"dcc-mcp-core>=(?P<floor>[0-9.]+),<(?P<upper>[0-9.]+)"', pyproject)
+    runbook = (Path(__file__).parents[1] / "install.md").read_text(encoding="utf-8")
 
     assert core is not None
+    assert core.group("floor") == MIN_CORE_VERSION == "0.22.2"
     assert core.group("upper") == "0.23.0"
+    assert f"`dcc-mcp-core` >={MIN_CORE_VERSION} and <{core.group('upper')}" in runbook
 
 
 def test_ci_core_latest_job_resolves_a_real_core_version():

@@ -31,7 +31,7 @@ try:
     EXIT_INSTALL = _core.INSTALL_EXIT_INSTALL
     EXIT_VERIFY = _core.INSTALL_EXIT_VERIFY
     EXIT_REQUIRES_RESTART = _core.INSTALL_EXIT_REQUIRES_RESTART
-except AttributeError:  # Compatibility until the Core #2252 exports reach the minimum release.
+except AttributeError:  # Allow lifecycle diagnostics to run with an outdated Core installation.
     EXIT_OK, EXIT_PREFLIGHT, EXIT_ACQUIRE = 0, 10, 20
     EXIT_INSTALL, EXIT_VERIFY, EXIT_REQUIRES_RESTART = 30, 40, 50
 
