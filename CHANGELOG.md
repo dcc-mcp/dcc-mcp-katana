@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.6.1](https://github.com/dcc-mcp/dcc-mcp-katana/compare/v0.6.0...v0.6.1) (2026-12-18)
+
+
+### Bug Fixes
+
+* raise Katana Core dependency baseline to 0.22.2 ([#24](https://github.com/dcc-mcp/dcc-mcp-katana/issues/24)) ([d286aa8](https://github.com/dcc-mcp/dcc-mcp-katana/commit/d286aa87cd9ff85082de72f893ab3394d9561b9e))
+
 ## [0.6.0](https://github.com/dcc-mcp/dcc-mcp-katana/compare/v0.5.3...v0.6.0) (2026-12-15)
 
 
