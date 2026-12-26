@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.6.2](https://github.com/dcc-mcp/dcc-mcp-katana/compare/v0.6.1...v0.6.2) (2026-12-26)
+
+
+### Documentation
+
+* make the CLI the primary install path ([#25](https://github.com/dcc-mcp/dcc-mcp-katana/issues/25)) ([a822888](https://github.com/dcc-mcp/dcc-mcp-katana/commit/a822888a80d9a7d3d5dff3031990388ae41408d4))
+* refresh the generated DCC Buddy host matrix pointer ([#33](https://github.com/dcc-mcp/dcc-mcp-katana/issues/33)) ([28ffcc0](https://github.com/dcc-mcp/dcc-mcp-katana/commit/28ffcc0515cf3cf0784c596bd5784561b1e3a017))
+
 ## [0.6.1](https://github.com/dcc-mcp/dcc-mcp-katana/compare/v0.6.0...v0.6.1) (2026-12-18)
 
 
